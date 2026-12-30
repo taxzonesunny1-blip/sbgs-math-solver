@@ -19,7 +19,7 @@ with col2:
     st.caption("Draw on the touchscreen or speak your math problem — it solves automatically.")
 
 # Put your Gemini API Key directly here
-api_key = st.secretsAQ.Ab8RN6KBe90V7oFza0HTTdSuYa8njlnesZaYN6BvA_gUaXSD0Q
+api_key = st.secrets["GEMINI_API_KEY"]
 
 client = genai.Client(api_key=api_key)
 
